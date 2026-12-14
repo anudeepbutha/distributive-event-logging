@@ -1,0 +1,6 @@
+2026/11/28 00:47:25 broker 3 listening on :9003 (data=data/broker-3, 3 partitions)
+2026/11/28 00:47:25 broker 3 registered in ZooKeeper at localhost:2181
+2026/11/28 00:47:25 broker 3: ISR now [3 1 2]
+2026/11/28 00:47:25 broker 3 is now LEADER (acks=all)
+2026/11/28 00:47:25 broker 3: ISR now [3 1 2]
+2026/11/28 00:47:25 broker 3: followers now map[1:localhost:9001 2:localhost:9002]

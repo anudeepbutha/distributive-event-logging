@@ -1,0 +1,2 @@
+writes ok: 490, failed attempts: 165, leaders seen: [3 2]
+LONGEST TIME WITHOUT A SUCCESSFUL WRITE: 3.84s  (from 5.0s to 8.9s into the test)

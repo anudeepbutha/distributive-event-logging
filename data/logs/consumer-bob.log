@@ -1,0 +1,5 @@
+2026/11/27 22:45:37 [bob] REBALANCE: members [ann bob] → I read partitions [1]
+2026/11/27 22:45:37 [bob] p1 starting at bookmark 0
+[bob] p1 offset 0: k2:b
+[bob] p1 offset 1: k4:d
+[bob] p1 offset 2: k7:g
